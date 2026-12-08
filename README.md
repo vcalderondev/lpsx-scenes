@@ -1,8 +1,8 @@
-# Lumen scenes
+# LPSX scenes
 
 Animated, low-poly backgrounds with MIDI music for the games in
-[Lumen PSX](https://github.com/vcalderondev/lumen-psx), the home screen for the PlayStation
-Classic. When you select a game, Lumen draws its scene behind the dashboard and plays its
+[LPSX](https://github.com/vcalderondev/lpsx), the home screen for the PlayStation
+Classic. When you select a game, LPSX draws its scene behind the dashboard and plays its
 music. The [library manager](https://lpsx.dev/admin) finds the scenes made for the
 games on your USB stick and installs them in one click.
 
@@ -22,8 +22,8 @@ npm run preview        # http://localhost:8130/player/preview.html
 ```
 
 The preview uses the reference player (`player/`), the same math, shaders and MIDI synth
-Lumen uses on the console. Tick *Lumen dashboard scrim* to see it as it looks behind the
-dashboard. *My own MIDI…* plays any MIDI file through Lumen's synth (it stays in your
+LPSX uses on the console. Tick *LPSX dashboard scrim* to see it as it looks behind the
+dashboard. *My own MIDI…* plays any MIDI file through LPSX's synth (it stays in your
 browser).
 
 ## Contributing a scene

@@ -1,7 +1,7 @@
-// Lumen scene player: loads, validates and renders a scene (FORMAT.md) with WebGL 1.
+// LPSX scene player: loads, validates and renders a scene (FORMAT.md) with WebGL 1.
 //
-// Reference implementation. Lumen (C, GLES on the PlayStation Classic) renders scenes with
-// the same math and shaders (lumen/src/scene.c): same camera, flat-shaded meshes, fog, star
+// Reference implementation. LPSX (C, GLES on the PlayStation Classic) renders scenes with
+// the same math and shaders (lpsx/src/scene.c): same camera, flat-shaded meshes, fog, star
 // and particle generators (xorshift32 seeds) and point-sprite glows, so the browser preview
 // matches the console. No dependencies. MIT License.
 
@@ -16,7 +16,7 @@ export const LIMITS = {
   midiBytes: 256 << 10,
 };
 export const LAYER_TYPES = ['gradient', 'stars', 'mesh', 'particles', 'glow'];
-// Lumen's system ids (lumen/dist/systems/*.ini)
+// LPSX's system ids (lpsx/dist/systems/*.ini)
 export const SYSTEMS = ['psx', 'nes', 'snes', 'n64', 'megadrive', 'mastersystem', 'gamegear', 'gb', 'gbc', 'gba', 'pce', 'arcade'];
 
 /** Title key for matching: lowercase letters and digits, a leading "the" dropped. */
@@ -314,7 +314,7 @@ void main() {
   if (uN > 3.5 && v > uP.z) c = mix(uC[2], uC[3], clamp((v - uP.z) / max(uP.w - uP.z, 1e-4), 0.0, 1.0));
   gl_FragColor = vec4(c, 1.0);
 }`;
-// Lumen's legibility scrim (main.c bake_scrim), for previews that show the dashboard look
+// LPSX's legibility scrim (main.c bake_scrim), for previews that show the dashboard look
 const FS_SCRIM = `
 precision mediump float;
 uniform float uDim; varying vec2 vUV;

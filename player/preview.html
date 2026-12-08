@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Lumen scenes preview</title>
+<title>LPSX scenes preview</title>
 <style>
   :root { color-scheme: dark; --bg: #000; --fg: #e8e8e8; --dim: #8a8a8a; --line: #222; --accent: #5cff97; }
   * { box-sizing: border-box; }
@@ -23,19 +23,19 @@
 </head>
 <body>
 <header>
-  <h1>Lumen scenes</h1>
+  <h1>LPSX scenes</h1>
   <select id="pick" aria-label="Scene"></select>
   <button id="music" type="button">Play music</button>
   <label class="file">My own MIDI… <input id="own" type="file" accept=".mid,.midi,audio/midi"></label>
   <label>Volume <input id="vol" type="range" min="5" max="100" value="35"> <span id="volv">35%</span></label>
-  <label><input id="scrim" type="checkbox" checked> Lumen dashboard scrim</label>
+  <label><input id="scrim" type="checkbox" checked> LPSX dashboard scrim</label>
 </header>
 <div class="stage"><canvas id="c"></canvas></div>
 <div class="info" id="info"></div>
 <div class="err" id="err"></div>
 <script type="module">
-import { loadScene, ScenePlayer } from './lumen-scene.mjs';
-import { renderMidi, playRendered, prepareMidi } from './lumen-synth.mjs';
+import { loadScene, ScenePlayer } from './lpsx-scene.mjs';
+import { renderMidi, playRendered, prepareMidi } from './lpsx-synth.mjs';
 
 const $ = (id) => document.getElementById(id);
 const index = await (await fetch('../index.json')).json();

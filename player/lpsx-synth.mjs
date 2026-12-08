@@ -1,7 +1,7 @@
-// Lumen synth: a tiny General MIDI synthesizer for scene music (FORMAT.md "Music").
+// LPSX synth: a tiny General MIDI synthesizer for scene music (FORMAT.md "Music").
 //
-// This file is the reference implementation. Lumen (C, on the PlayStation Classic) renders
-// MIDI with the same algorithm (lumen/src/midisynth.c): same instrument table, envelopes,
+// This file is the reference implementation. LPSX (C, on the PlayStation Classic) renders
+// MIDI with the same algorithm (lpsx/src/midisynth.c): same instrument table, envelopes,
 // drum kit, echo and soft clip, so a scene sounds the same in the browser and on the console.
 // The whole file is rendered to PCM up front (a few MB), then played as a loop that jumps
 // back to the first CC 111 (loop start, the RPG Maker convention) or to the beginning.
@@ -288,7 +288,7 @@ export function playRendered(ctx, r, { volume = 0.8 } = {}) {
 
 // ---- preparing a user's own MIDI for a game -------------------------------------------
 // Imported files are often messy (stray parts long after the song, full-scale mixes). This
-// rewrites them as a clean format-0 file that Lumen's synth plays well:
+// rewrites them as a clean format-0 file that LPSX's synth plays well:
 //  - cuts everything after the first stretch of `maxGap` seconds without any note event
 //    (sequencer leftovers), and ends the file when the last kept note ends;
 //  - when the file already repeats the song (game rips often loop it many times), keeps one

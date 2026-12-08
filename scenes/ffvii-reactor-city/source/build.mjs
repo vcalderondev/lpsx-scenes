@@ -192,7 +192,7 @@ const scene = {
   id: 'ffvii-reactor-city',
   version: 1,
   name: 'Reactor City',
-  author: 'Lumen PSX',
+  author: 'LPSX',
   license: 'CC-BY-4.0',
   description: 'An industrial city at night: green-glowing reactors, smoke, a slow airship and drifting motes of energy. Original low-poly scene and music.',
   games: [{

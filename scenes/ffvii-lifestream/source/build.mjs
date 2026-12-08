@@ -50,7 +50,7 @@ const scene = {
   id: 'ffvii-lifestream',
   version: 1,
   name: 'Motes of Light',
-  author: 'Lumen PSX',
+  author: 'LPSX',
   license: 'CC-BY-4.0',
   description: 'Darkness, a green light breathing from below and motes of light drifting up at every depth. Particles only. Original music.',
   games: [{

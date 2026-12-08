@@ -2,8 +2,8 @@
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, relative } from 'node:path';
-import { loadScene, LIMITS } from '../../player/lumen-scene.mjs';
-import { renderMidi, parseMidi } from '../../player/lumen-synth.mjs';
+import { loadScene, LIMITS } from '../../player/lpsx-scene.mjs';
+import { renderMidi, parseMidi } from '../../player/lpsx-synth.mjs';
 
 export const ROOT = new URL('../..', import.meta.url).pathname.replace(/\/$/, '');
 

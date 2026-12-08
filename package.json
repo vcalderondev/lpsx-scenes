@@ -1,8 +1,8 @@
 {
-  "name": "lumen-scenes",
+  "name": "lpsx-scenes",
   "private": true,
   "type": "module",
-  "description": "Animated low-poly backgrounds with MIDI music for Lumen PSX, per game",
+  "description": "Animated low-poly backgrounds with MIDI music for LPSX, per game",
   "scripts": {
     "validate": "node tools/validate.mjs",
     "index": "node tools/build-index.mjs",
